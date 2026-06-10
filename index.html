@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: Arial;
+  }
+  body{
+   background-color: #f3dfc2; 
+  }
+  .heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 30px;
+    background: #f5e2c8;
+  }
+  .logo{
+    font-weight: bolder;
+    font-size: x-large;
+  }
+  .anchor{
+    margin: auto;
+    display: flex;
+    gap: 30px;
+  }
+  .anchor a{
+    position: relative;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    right: 25px;
+  }
+  .anchor a.home{
+  color: orange ;
+}
+.banner{
+  background-color: orange;
+  width:90%;
+  height:300px;
+  margin: 50px auto;
+  border-radius: 30px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  flex-direction: column;
+  position: relative;
+  bottom: 40px;
+}
+.first{
+  position: absolute;
+  font-family: sans-serif;
+  font-size: 30px;
+  bottom: 220px;
+  left: 456px;
+}
+.second{
+  display: flex;
+  position: absolute;
+  font-family: sans-serif;
+  height: 400px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 40px;
+  box-shadow: 0 50px 50px rgba(0, 0, 0, 0.1);
+  justify-content: space-between;
+  align-items: center;
+padding: 0 50px;
+border: 1px solid rgba(255, 255, 255, 0.2);
+left: 74px;
+top: 100px;
+}
+.product{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+  position: absolute;
+  color: #666;
+  right: 928px;
+  bottom: 250px;
+  font-size: 28px;
+  font-weight: 600px;
+  color: #333333;
+  letter-spacing: 0.3px;
+  max-width: 250px;
+}
+.lorem{
+  position: relative;
+  width: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.9;
+  font-weight: 400;
+  max-width: 300px;
+  top: 30px;
+  right: 13px;
+}
+.loremii{
+   position: relative;
+  width: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.8;
+  font-weight: 400;
+  max-width: 300px;
+  bottom: 40px;
+  left: 13px;
+}
+.colors{
+display: flex;
+gap: 15px;
+}
+.circle{
+  position: relative;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+  bottom: 30px;
+  left: 13px;
+}
+.circle:hover{
+  transform: scale(1.1);
+}
+.grey{
+  background-color: #4b4b4b;
+}
+.cyan{
+  background-color: #00ffff;
+}
+.red{
+  background-color: #a52a2a;
+}
+.btn{
+  position: relative;
+  width: 94px;
+  padding: 5px;
+  margin: 2px;
+  border-radius: 10px;
+  background-color: #000;
+  color: orange;
+  left: 10px;
+  bottom: 7px;
+}
+.shoeb{
+position: relative;
+    }
+    .circlea{
+      position: relative;
+      width: 320px;
+      height: 320px;
+      background: linear-gradient(180deg,#fff7ea,#f4d7b5);
+      border-radius: 50%;
+      top: 20px;
+      z-index: 1;
+    }
+    .shoe{
+      width: 350px;
+      position: absolute;
+      top: 160px;
+      left: 50%;
+      transform: translateX(-50%)
+      translateY(-100px);
+      z-index:2;
+    }
+    
+
+    
+
+
+
+  
+</style>
+<body>
+  <!--header-->
+  <header class="heading">
+<div class="logo">
+LunDev
+</div>
+<nav class="anchor">
+  <a class="home" href="#">HOME</a>
+  <a href="#">INFO</a>
+  <a href="#">CONTACT</a>
+  <a href="#">SHOP</a>
+</nav>
+  </header>
+  <section , class="banner">
+    <!--first container-->
+    <div class="first" >
+      <h2>Banner for web</h2>
+    </div>
+    <!--second container-->
+     <!--leftside-->
+    <div class="second">
+     <h2 class="product">Product summer hot sale 2022</h2>
+     <p
+      class="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus asperiores eveniet cupiditate aliquid ratione, dignissimos nulla eos maxime voluptas ipsum dolorum explicabo nobis suscipit harum animi magnam quis fuga autem.</p>
+    <!--middle roll-->
+    <div class="shoeb">
+      <div class="circlea"></div>
+      <img class="shoe" src="./shoe.png" alt="shoe">
+    </div>
+    <!--left side-->
+    <div>
+      <p class="loremii">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, maiores praesentium quaerat quas repellat facere harum quae esse quibusdam vel cupiditate totam veniam consectetur modi amet dicta libero accusantium officiis?</p>
+      <div class="colors" >
+        <span class="circle grey"></span>
+        <span class="circle cyan"></span>
+        <span class="circle red" ></span>
+      </div>
+      <button class="btn">Add to card</button>
+       </div>
+    </div>
+    </section>
+
+</body>
+</html>
